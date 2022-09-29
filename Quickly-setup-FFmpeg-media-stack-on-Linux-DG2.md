@@ -199,7 +199,7 @@ $ source env.sh
     build_vpl_runtime
     build_ffmpeg
 
-    $ sh build_install.sh
+    $ sh ./build_install.sh
    ```
 
 
