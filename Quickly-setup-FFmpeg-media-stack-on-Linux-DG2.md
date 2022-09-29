@@ -30,7 +30,7 @@ $ sudo reboot
 ```
 * Follow [Build-Kernel-From-Source-Code](https://github.com/intel/media-driver/wiki/Build-Kernel-from-source-code) to check the GuC/HuC status.
 
-## Build and install media-driver, libva, gmmlib, Onevpl, FFmpeg in one script
+## Build and install media-driver, libva, gmmlib, OneVPL, FFmpeg in one script
 
 * Set environment variable by creating env.sh. NOTE: You can change the USER and git config variables by yourself.
  ```bash
