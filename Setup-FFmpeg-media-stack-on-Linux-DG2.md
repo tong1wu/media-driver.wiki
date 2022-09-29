@@ -14,7 +14,7 @@ Current media-driver was verified against[intel_gpu_i915_backports](https://gith
 * Clone the repo and checkout to ubuntu/main branch
 
 ```bash
-$ git clone https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
+$ git clone https://github.com/intel-gpu/intel-gpu-i915-backports.git
 $ git checkout ubuntu/main
 ```
 * Follow the [README](https://github.com/intel-gpu/intel-gpu-i915-backports/tree/ubuntu/main) to download the DKMS and correlated Kernel version
