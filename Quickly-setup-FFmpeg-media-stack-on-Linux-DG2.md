@@ -51,7 +51,7 @@ export LIBVA_DRIVERS_PATH=$ROOT_INSTALL_DIR/lib/dri
 
 $ source env.sh
 ```
-* Build and install the component in on script
+* Build and install the component in one script
    ```bash
    $ cd ~
    $ touch build_install.sh
